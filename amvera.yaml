@@ -1,0 +1,16 @@
+runtime: python
+version: "3.11"
+
+build:
+  commands:
+    - pip install -r requirements.txt
+
+run:
+  command: python bot.py
+
+resources:
+  cpu: 0.5
+  memory: 512M
+
+# Переменные окружения настраиваются в интерфейсе Amvera:
+# BOT_TOKEN, ADMIN_CHAT_ID, SBP_PHONE, SBP_CARD_OWNER
